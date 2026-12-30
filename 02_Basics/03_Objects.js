@@ -72,3 +72,35 @@ console.log(Object.entries(tinderUser)); // [ [ 'id', '123abc' ], [ 'name', 'sam
 
 console.log(tinderUser.hasOwnProperty('isLoggedIn')); // true
 console.log(tinderUser.hasOwnProperty('isLogged')); // false
+
+
+const course ={
+    coursename: "js in hindi",
+    price:"999",
+    courseInstructor: "hitesh"
+}
+
+// console.log(course.courseInstructor)
+
+// const {courseInstructor} = course
+// console.log(courseInstructor);  // ans => hitesh
+
+const {courseInstructor : instructor} = course
+console.log(instructor); // ans => hitesh
+
+// const navbar = ({company}) => {
+// }
+// navbar(company = "Rajkot") // 
+
+// JSON
+// {
+//     "name": "Rajkot",
+//     "coursename" : "js in hindi",
+//     "price": "free"
+// }
+
+ [
+    {},
+    {},
+    {}
+ ]
